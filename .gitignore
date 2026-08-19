@@ -1,0 +1,9 @@
+build/
+out/
+*.user
+*.suo
+*.pdb
+*.exe
+*.exp
+*.lib
+*.obj
