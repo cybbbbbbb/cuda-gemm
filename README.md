@@ -1,6 +1,6 @@
 # CUDA SGEMM vs. cuBLAS
 
-一个可直接运行的 CUDA 单精度矩阵乘法（SGEMM）示例，用共享内存 tiled kernel 与 cuBLAS `cublasSgemm` 做性能和数值结果对比。
+一个可直接运行的 CUDA 单精度矩阵乘法（SGEMM）示例，用共享内存 tiled kernel 与 cuBLAS `cublasSgemm` 做性能和数值结果对比。核心实现位于 `sgemm/sgemm.cu`。
 
 ## 功能
 
@@ -22,7 +22,7 @@ cmake --build build --config Release -j
 也可以直接使用 `nvcc`：
 
 ```bash
-nvcc -O3 -std=c++17 sgemm.cu -lcublas -o sgemm_bench
+nvcc -O3 -std=c++17 sgemm/sgemm.cu -lcublas -o sgemm_bench
 ```
 
 ## 运行
